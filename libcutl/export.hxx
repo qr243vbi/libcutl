@@ -12,29 +12,29 @@
 // used before their inline definition. The workaround is to reorder code. In
 // the end it's all trial and error.
 
-#if defined(LIBCUTL_STATIC)         // Using static.
-#  define LIBCUTL_EXPORT
+#if defined(LIBCUTL_STATIC) // Using static.
+#define LIBCUTL_EXPORT
 #elif defined(LIBCUTL_STATIC_BUILD) // Building static.
-#  define LIBCUTL_EXPORT
-#elif defined(LIBCUTL_SHARED)       // Using shared.
-#  ifdef _WIN32
-#    define LIBCUTL_EXPORT __declspec(dllimport)
-#  else
-#    define LIBCUTL_EXPORT
-#  endif
+#define LIBCUTL_EXPORT
+#elif defined(LIBCUTL_SHARED) // Using shared.
+#ifdef _WIN32
+#define LIBCUTL_EXPORT __declspec(dllimport)
+#else
+#define LIBCUTL_EXPORT
+#endif
 #elif defined(LIBCUTL_SHARED_BUILD) // Building shared.
-#  ifdef _WIN32
-#    define LIBCUTL_EXPORT __declspec(dllexport)
-#  else
-#    define LIBCUTL_EXPORT
-#  endif
+#ifdef _WIN32
+#define LIBCUTL_EXPORT __declspec(dllexport)
+#else
+#define LIBCUTL_EXPORT
+#endif
 #else
 // If none of the above macros are defined, then we assume we are being used
 // by some third-party build system that cannot/doesn't signal the library
 // type. Note that this fallback works for both static and shared but in case
 // of shared will be sub-optimal compared to having dllimport.
 //
-#  define LIBCUTL_EXPORT            // Using static or shared.
+#define LIBCUTL_EXPORT // Using static or shared.
 #endif
 
 #endif // LIBCUTL_EXPORT_HXX

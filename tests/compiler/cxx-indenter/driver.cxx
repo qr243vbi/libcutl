@@ -13,14 +13,12 @@
 using namespace std;
 using namespace cutl::compiler;
 
-int
-main ()
-{
-  //std::wostream& os (wcout);
-  //ostream_filter<cxx_indenter, wchar_t> filt (os);
+int main() {
+  // std::wostream& os (wcout);
+  // ostream_filter<cxx_indenter, wchar_t> filt (os);
 
-  std::ostream& os (cout);
-  ostream_filter<cxx_indenter, char> filt (os);
+  std::ostream &os(cout);
+  ostream_filter<cxx_indenter, char> filt(os);
 
   os << "if (true)"
      << "{"
@@ -38,8 +36,7 @@ main ()
      << "//" << endl
      << "a ();"
      << "else" << endl
-     << "b ();"
-     << endl;
+     << "b ();" << endl;
 
   os << "if (false)"
      << "{"
@@ -71,15 +68,13 @@ main ()
   //
   os << "do" << endl
      << "f ();"
-     << "while (false);"
-     << endl;
+     << "while (false);" << endl;
 
   os << "do"
      << "{"
      << "f ();"
      << "}"
-     << "while (false);"
-     << endl;
+     << "while (false);" << endl;
 
   os << "do"
      << "{"
@@ -88,8 +83,7 @@ main ()
      << "g ();"
      << "}"
      << "}"
-     << "while (false);"
-     << endl;
+     << "while (false);" << endl;
 
   os << "do"
      << "{"
@@ -97,8 +91,7 @@ main ()
      << "f ();"
      << "while (false);"
      << "}"
-     << "while (false);"
-     << endl;
+     << "while (false);" << endl;
 
   os << "do"
      << "{"
@@ -108,8 +101,7 @@ main ()
      << "}"
      << "while (false);"
      << "}"
-     << "while (false);"
-     << endl;
+     << "while (false);" << endl;
 
   os << "{"
      << "f (\"CREATE TABLE \\\"test\\\" (\"" << endl
@@ -122,49 +114,49 @@ main ()
      << "static int i[] = {{0,\n0},{1,\n1}};"
      << "}";
 
-/*
-  @@ TODO: still misindents (if-else association problem)
+  /*
+    @@ TODO: still misindents (if-else association problem)
 
-  os << "{"
-     << "if (foo != bar)" << endl
-     << "if (foo (bar))" << endl
-     << "baz = true;"
-     << "else" << endl
-     << "baz = false;"
-     << "else" << endl
-     << "biz = true;"
-     << endl
-     << "biz = false;"
-     << "}";
+    os << "{"
+       << "if (foo != bar)" << endl
+       << "if (foo (bar))" << endl
+       << "baz = true;"
+       << "else" << endl
+       << "baz = false;"
+       << "else" << endl
+       << "biz = true;"
+       << endl
+       << "biz = false;"
+       << "}";
 
-  os << "{"
-     << "if (foo != bar)" << endl
-     << "if (foo (bar))"
-     << "{"
-     << "baz = true;"
+    os << "{"
+       << "if (foo != bar)" << endl
+       << "if (foo (bar))"
+       << "{"
+       << "baz = true;"
 
-     << "if (x)" << endl
-     << "test ();"
-     << "else" << endl
-     << "test ();"
-     << endl
+       << "if (x)" << endl
+       << "test ();"
+       << "else" << endl
+       << "test ();"
+       << endl
 
-     << "if (x)" << endl
-     << "if (y)"
-     << "{"
-     << "test ();"
-     << "}"
-     << "else"
-     << "{"
-     << "test ();"
-     << "}"
+       << "if (x)" << endl
+       << "if (y)"
+       << "{"
+       << "test ();"
+       << "}"
+       << "else"
+       << "{"
+       << "test ();"
+       << "}"
 
-     << "}"
-     << "else"
-     << "{"
-     << "test ();"
-     << "}"
-     << "biz = false;"
-     << "}";
-*/
+       << "}"
+       << "else"
+       << "{"
+       << "test ();"
+       << "}"
+       << "biz = false;"
+       << "}";
+  */
 }

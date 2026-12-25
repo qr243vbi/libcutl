@@ -22,17 +22,17 @@
 // 3.0.0-b.2    0000299999999995020
 // 2.2.0-a.1.z  0000200001999990011
 //
-#define LIBCUTL_VERSION       $libcutl.version.project_number$ULL
-#define LIBCUTL_VERSION_STR   "$libcutl.version.project$"
-#define LIBCUTL_VERSION_ID    "$libcutl.version.project_id$"
+#define LIBCUTL_VERSION $libcutl.version.project_number$ULL
+#define LIBCUTL_VERSION_STR "$libcutl.version.project$"
+#define LIBCUTL_VERSION_ID "$libcutl.version.project_id$"
 
 #define LIBCUTL_VERSION_MAJOR $libcutl.version.major$
 #define LIBCUTL_VERSION_MINOR $libcutl.version.minor$
 #define LIBCUTL_VERSION_PATCH $libcutl.version.patch$
 
-#define LIBCUTL_PRE_RELEASE   $libcutl.version.pre_release$
+#define LIBCUTL_PRE_RELEASE $libcutl.version.pre_release$
 
-#define LIBCUTL_SNAPSHOT      $libcutl.version.snapshot_sn$ULL
-#define LIBCUTL_SNAPSHOT_ID   "$libcutl.version.snapshot_id$"
+#define LIBCUTL_SNAPSHOT $libcutl.version.snapshot_sn$ULL
+#define LIBCUTL_SNAPSHOT_ID "$libcutl.version.snapshot_id$"
 
 #endif // LIBCUTL_VERSION
