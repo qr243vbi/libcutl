@@ -5,11 +5,6 @@
 
 #include <libcutl/exception.hxx>
 
-namespace cutl
-{
-  char const* exception::
-  what () const noexcept
-  {
-    return typeid (*this).name ();
-  }
-}
+namespace cutl {
+char const *exception::what() const noexcept { return typeid(*this).name(); }
+} // namespace cutl
