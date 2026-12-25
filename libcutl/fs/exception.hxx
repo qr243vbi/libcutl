@@ -8,29 +8,21 @@
 
 #include <libcutl/export.hxx>
 
-namespace cutl
-{
-  namespace fs
-  {
-    struct LIBCUTL_EXPORT error: exception
-    {
-      error (int code): code_ (code) {}
+namespace cutl {
+namespace fs {
+struct LIBCUTL_EXPORT error : exception {
+  error(int code) : code_(code) {}
 
-      // Error code (errno).
-      //
-      int
-      code () const
-      {
-        return code_;
-      }
+  // Error code (errno).
+  //
+  int code() const { return code_; }
 
-      virtual char const*
-      what () const noexcept;
+  virtual char const *what() const noexcept;
 
-    private:
-      int code_;
-    };
-  }
-}
+private:
+  int code_;
+};
+} // namespace fs
+} // namespace cutl
 
 #endif // LIBCUTL_FS_EXCEPTION_HXX

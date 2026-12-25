@@ -4,22 +4,16 @@
 #ifndef LIBCUTL_META_REMOVE_P_HXX
 #define LIBCUTL_META_REMOVE_P_HXX
 
-namespace cutl
-{
-  namespace meta
-  {
-    template <typename X>
-    struct remove_p
-    {
-      typedef X r;
-    };
+namespace cutl {
+namespace meta {
+template <typename X> struct remove_p {
+  typedef X r;
+};
 
-    template <typename X>
-    struct remove_p<X*>
-    {
-      typedef X r;
-    };
-  }
-}
+template <typename X> struct remove_p<X *> {
+  typedef X r;
+};
+} // namespace meta
+} // namespace cutl
 
 #endif // LIBCUTL_META_REMOVE_P_HXX

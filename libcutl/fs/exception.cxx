@@ -3,14 +3,8 @@
 
 #include <libcutl/fs/exception.hxx>
 
-namespace cutl
-{
-  namespace fs
-  {
-    char const* error::
-    what () const noexcept
-    {
-      return "filesystem error";
-    }
-  }
-}
+namespace cutl {
+namespace fs {
+char const *error::what() const noexcept { return "filesystem error"; }
+} // namespace fs
+} // namespace cutl

@@ -7,16 +7,12 @@
 #include <libcutl/meta/remove-c.hxx>
 #include <libcutl/meta/remove-v.hxx>
 
-namespace cutl
-{
-  namespace meta
-  {
-    template <typename X>
-    struct remove_cv
-    {
-      typedef typename remove_v<typename remove_c<X>::r>::r r;
-    };
-  }
-}
+namespace cutl {
+namespace meta {
+template <typename X> struct remove_cv {
+  typedef typename remove_v<typename remove_c<X>::r>::r r;
+};
+} // namespace meta
+} // namespace cutl
 
 #endif // LIBCUTL_META_REMOVE_CV_HXX

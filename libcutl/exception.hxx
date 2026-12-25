@@ -8,15 +8,12 @@
 
 #include <libcutl/export.hxx>
 
-namespace cutl
-{
-  struct LIBCUTL_EXPORT exception: std::exception
-  {
-    // By default return the exception type name ( typeid (*this).name () ).
-    //
-    virtual char const*
-    what () const noexcept;
-  };
-}
+namespace cutl {
+struct LIBCUTL_EXPORT exception : std::exception {
+  // By default return the exception type name ( typeid (*this).name () ).
+  //
+  virtual char const *what() const noexcept;
+};
+} // namespace cutl
 
 #endif // LIBCUTL_EXCEPTION_HXX

@@ -4,20 +4,16 @@
 #ifndef LIBCUTL_META_ANSWER_HXX
 #define LIBCUTL_META_ANSWER_HXX
 
-namespace cutl
-{
-  namespace meta
-  {
-    struct yes
-    {
-      char filling;
-    };
+namespace cutl {
+namespace meta {
+struct yes {
+  char filling;
+};
 
-    struct no
-    {
-      char filling[2];
-    };
-  }
-}
+struct no {
+  char filling[2];
+};
+} // namespace meta
+} // namespace cutl
 
 #endif // LIBCUTL_META_ANSWER_HXX
